@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <radialGradient id="halo" cx="67%" cy="49%" r="57%">
+      <stop stop-color="#194779"/>
+      <stop offset=".57" stop-color="#102641"/>
+      <stop offset="1" stop-color="#091526"/>
+    </radialGradient>
+    <linearGradient id="record" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#18375c"/>
+      <stop offset=".42" stop-color="#081425"/>
+      <stop offset=".72" stop-color="#102b4b"/>
+      <stop offset="1" stop-color="#070e19"/>
+    </linearGradient>
+    <linearGradient id="grooves" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#6eb8f0"/>
+      <stop offset=".4" stop-color="#203e64"/>
+      <stop offset=".7" stop-color="#437eb1"/>
+      <stop offset="1" stop-color="#192e48"/>
+    </linearGradient>
+    <linearGradient id="pulse" gradientUnits="userSpaceOnUse" x1="10" x2="600">
+      <stop stop-color="#448ac9" stop-opacity="0"/>
+      <stop offset=".38" stop-color="#72bdf6"/>
+      <stop offset=".56" stop-color="#f2c77a"/>
+      <stop offset=".8" stop-color="#ffe8b3"/>
+      <stop offset="1" stop-color="#e4a94c"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#091526"/>
+      <stop offset="1" stop-color="#091526" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 36V0H36" fill="none" stroke="#80b7f2" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+
+  <path fill="url(#halo)" d="M0 0h600v420H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v420H0z"/>
+  <g fill="none" stroke="#3b75aa" opacity=".45">
+    <path d="M0 316C124 275 188 275 302 296s191 5 298-60M0 331c134-47 211-38 302-17s201-3 298-53M0 350c136-47 221-35 302-17s206 2 298-53M0 367c146-46 232-30 302-14s216-1 298-53M0 385c152-48 242-25 302-13s216 4 298-48M0 406c152-44 255-23 302-14s228 10 298-45"/>
+  </g>
+
+  <g transform="translate(381 208)">
+    <circle r="183" fill="none" stroke="#6699ca" stroke-opacity=".38" stroke-dasharray="1 5"/>
+    <circle r="164" fill="url(#record)" stroke="url(#grooves)" stroke-width="2"/>
+    <g fill="none" stroke="url(#grooves)" opacity=".68">
+      <circle r="155"/>
+      <circle r="150"/>
+      <circle r="141"/>
+      <circle r="134"/>
+      <circle r="126"/>
+      <circle r="119"/>
+      <circle r="111"/>
+      <circle r="100"/>
+      <circle r="94"/>
+      <circle r="84"/>
+      <circle r="76"/>
+    </g>
+    <path d="M-136-45A143 143 0 0 1 20-142M-120-41A127 127 0 0 1 16-126M118 67A136 136 0 0 1 18 135" fill="none" stroke="#83c9ff" stroke-opacity=".6"/>
+    <circle r="62" fill="#10253d" stroke="#6caae3" stroke-opacity=".65"/>
+    <circle r="51" fill="none" stroke="#6caae3" stroke-opacity=".35" stroke-dasharray="2 5"/>
+    <circle r="30" fill="none" stroke="#f2c77a" stroke-opacity=".45"/>
+    <circle r="7" fill="#f2c77a"/>
+    <path d="M-199 0h7m384 0h7M0-199v7m0 384v7" stroke="#8dc9ff" stroke-opacity=".6"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 261c98 3 131-11 181-35s84-40 138-25 119 51 281-21M0 252c102 5 155-26 201-43s67-27 119-17 103 44 280-27M0 272c114-2 158-10 210-36s79-30 140-14 121 28 250-20" stroke="#5aaae9" stroke-opacity=".32"/>
+    <path id="signal" d="M0 248l115-7 8-3 9 4 8-9 6 10 9-6 9 1 9-16 7 23 7-14 10 3 9-6 10 7 8-13 6 16 8-10 17-3 10-6 7 10 9-6 9 2 8-17 7 22 8-16 8 7 13-3 12-2 8-9 9 12 7-18 7 16 8-45 7 81 7-54 7 16 7-20 7 23 11-16 16-2 9-4 8 5 8-11 7 14 9-12 7 5 11-3 12-1 8-12 8 20 8-48 7 66 7-40 7 14 8-10 7 5 17-5 15-2" stroke="url(#pulse)" stroke-width="2"/>
+    <use href="#signal" opacity=".23" style="filter: blur(4px)"/>
+  </g>
+  <path fill="url(#edge)" d="M0 0h156v420H0z"/>
+</svg>

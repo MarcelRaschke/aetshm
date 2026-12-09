@@ -7,7 +7,8 @@ Die öffentlichen Seiten liegen in `public/` (Docroot laut `docker/nginx/conf.d/
 | Pfad | Zweck |
 | --- | --- |
 | `public/*.php` | Seiten: Start, Biografie, News, Events, Musik, Galerie, Links, Gästebuch |
-| `public/assets/site.css` | Stylesheet (Synthwave-Look, Neon-Akzente) |
+| `public/assets/site.css` | Gemeinsames Stylesheet (Dunkelblau und Gold) |
+| `public/assets/hero-visual.svg` | Dekorative Plattengrafik mit Klangwelle für die Startseite |
 | `app/config.php` | Konstanten, `GALLERY_BASE_URL` per Umgebungsvariable überschreibbar |
 | `app/bootstrap.php` | `load_content()`, `h()`, `format_date()` |
 | `app/html.php` | Allow-List-Sanitizer für autorengepflegtes HTML |

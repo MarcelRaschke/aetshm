@@ -30,16 +30,18 @@ function render_page(string $title, string $activeFile, callable $body): void
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= h($pageTitle) ?></title>
     <meta name="description" content="<?= h(SITE_TAGLINE) ?>">
-    <link rel="stylesheet" href="assets/site.css">
+    <link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body>
 <header class="site-header">
-    <a class="brand" href="index.php"><?= h(SITE_NAME) ?></a>
-    <nav class="site-nav" aria-label="Hauptnavigation">
-        <?php foreach (NAV_ITEMS as $file => $label): ?>
-            <a href="<?= h($file) ?>"<?= $file === $activeFile ? ' aria-current="page"' : '' ?>><?= h($label) ?></a>
-        <?php endforeach; ?>
-    </nav>
+    <div class="header-inner">
+        <a class="brand" href="index.php"><?= h(SITE_NAME) ?></a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+            <?php foreach (NAV_ITEMS as $file => $label): ?>
+                <a href="<?= h($file) ?>"<?= $file === $activeFile ? ' aria-current="page"' : '' ?>><?= h($label) ?></a>
+            <?php endforeach; ?>
+        </nav>
+    </div>
 </header>
 <main class="site-main">
     <?php $body(); ?>
